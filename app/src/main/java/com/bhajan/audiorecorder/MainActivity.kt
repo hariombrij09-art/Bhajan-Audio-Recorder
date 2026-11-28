@@ -245,9 +245,7 @@ class MainActivity : AppCompatActivity() {
         status.textSize = 16f
         status.setTypeface(null, android.graphics.Typeface.BOLD)
         status.setPadding(4, 0, 4, 0)
-        status.setTextColor(
-            getThemeColor(android.R.attr.textColorPrimary)
-        )
+        status.setTextColor(Color.WHITE)
         status.gravity = Gravity.CENTER
 
         panel.addView(status)
@@ -256,9 +254,7 @@ class MainActivity : AppCompatActivity() {
         timerText.textSize = 26f
         timerText.setTypeface(null, android.graphics.Typeface.BOLD)
         timerText.setPadding(4, 10, 4, 10)
-        timerText.setTextColor(
-            getThemeColor(android.R.attr.textColorPrimary)
-        )
+        timerText.setTextColor(Color.WHITE)
         timerText.gravity = Gravity.CENTER
         timerText.setPadding(4, 0, 4, 0)
 
@@ -575,7 +571,7 @@ private fun showRecordings() {
         val nameText = TextView(this)
         nameText.text = names[i]
         nameText.textSize = 16f
-        nameText.setTextColor(getThemeColor(android.R.attr.textColorPrimary))
+        nameText.setTextColor(Color.WHITE)
         nameText.setPadding(4, 8, 4, 8)
 
         row.addView(
